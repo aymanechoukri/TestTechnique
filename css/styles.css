@@ -458,3 +458,38 @@ h3 {
 .partners img {
   width: 10rem;
 }
+
+/* Testimonials */
+#testimonials {
+  text-align: center;
+  background: var(--blue) url(../images/review-pattern.svg) center top/min(100%, 120rem) auto no-repeat;
+  padding-block: 9.375rem;
+}
+#testimonials h2 {
+  color: white;
+}
+#testimonials .eyebrow {
+  color: var(--pale);
+}
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 1.875rem;
+  margin-top: 5rem;
+}
+.reviews figure {
+  margin: 0;
+  padding: 6.25rem 3.5rem;
+  background: white;
+}
+.reviews figcaption {
+  margin-top: 2.25rem;
+  color: var(--blue);
+}
+.reviews strong {
+  display: block;
+  font: 600 1.5rem/2rem var(--hind);
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
