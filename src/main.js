@@ -28,6 +28,7 @@ slides.forEach((slide, index) => {
   button.setAttribute("aria-pressed", index === 0);
   button.addEventListener("click", () => {
     hero.innerHTML = slide.innerHTML;
+    hero.classList.toggle("alternate", index !== 0);
     for (const item of slideBar.children) item.setAttribute("aria-pressed", item === button);
   });
   slideBar.append(button);
@@ -56,6 +57,7 @@ cards.forEach((card, index) => {
   dots.append(dot);
 });
 
+document.documentElement.classList.add("enhanced");
 const menu = document.querySelector(".menu");
 function setMenu(open) {
   menu.setAttribute("aria-expanded", open);
@@ -99,3 +101,10 @@ if (window.gsap && window.ScrollTrigger) {
     }
   });
 }
+
+// Keep keyboard focus on the disclosure when a project is dismissed.
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    for (const tile of projects) tile.setAttribute("aria-expanded", "false");
+  }
+});

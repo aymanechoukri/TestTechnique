@@ -9,10 +9,12 @@
     <link rel="preload" href="fonts/hind-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/open-sans-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/open-sans-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="images/scissors.svg" />
     <link rel="stylesheet" href="./css/styles.css" />
     <title>urho. — Creative Studio</title>
   </head>
   <body>
+    <a class="skip" href="#content">Skip to content</a>
     <header class="header">
       <a class="logo" href="#home">urho.</a>
       <button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
@@ -28,11 +30,11 @@
       </nav>
       <a class="quote" href="#contact">Get a quote</a>
     </header>
-    <main>
+    <main id="content">
       <section id="home">
         <div class="home-container">
           <div class="lines" role="group" aria-label="Featured content"></div>
-          <div class="hook-home">
+          <div class="hook-home" aria-live="polite" aria-atomic="true">
             <p class="title-hook eyebrow">Offer for individual</p>
             <h1 class="title2-hook">
               We Create Great
@@ -47,13 +49,7 @@
             <a class="more-info" href="#about">Read more</a>
           </div>
           <div class="hook-image">
-            <img
-              src="images/hero.webp"
-              fetchpriority="high"
-              width="780"
-              height="920"
-              alt="Agency team member"
-            />
+            <img src="images/hero.webp" fetchpriority="high" width="780" height="920" alt="" />
           </div>
         </div>
       </section>
@@ -280,7 +276,7 @@
       <section class="wrap partners" aria-label="Partners">
         <img src="images/logoipsum.svg" width="160" height="70" loading="lazy" alt="Logoipsum" />
         <img src="images/sass.svg" width="160" height="70" loading="lazy" alt="Sass" />
-        <img src="images/behance.svg" width="160" height="69.999" loading="lazy" alt="Behance" />
+        <img src="images/behance.svg" width="160" height="70" loading="lazy" alt="Behance" />
         <img src="images/envato.svg" width="160" height="70" loading="lazy" alt="Envato" />
         <img src="images/jquery.svg" width="160" height="70" loading="lazy" alt="jQuery" />
       </section>
@@ -310,8 +306,13 @@
           </figure>
           <figure>
             <blockquote>
-              I highly recommend agency services. It is a professional and creative company that takes its
-              customers and their expectations very seriously.
+              I highly recommend agency services.
+              <br class="desktop" />
+              It is a professional and creative
+              <br class="desktop" />
+              company that takes its customers and
+              <br class="desktop" />
+              their expectations very seriously.
             </blockquote>
             <figcaption>
               <strong>Adam Tylor</strong>
@@ -455,7 +456,7 @@
           </ul>
         </section>
       </div>
-      <p class="wrap copyright">© 2022 • Urho • Creative Studio Template</p>
+      <p class="wrap copyright">© 2022&nbsp; •&nbsp; Urho&nbsp; •&nbsp; Creative Studio Template</p>
     </footer>
   </body>
 </html>
