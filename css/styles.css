@@ -428,3 +428,24 @@ h3 {
 .benefits h3 {
   margin-bottom: 1rem;
 }
+
+/* Technology panel */
+#solutions {
+  display: grid;
+  grid-template-columns: 15.9375rem 50.625rem 1fr;
+  margin: 9.5rem auto 0;
+  max-width: 120rem;
+}
+#solutions:before,
+#solutions:after {
+  content: "";
+  background: var(--blue);
+  margin-block: 9.375rem;
+}
+#solutions:after {
+  background: #d9d9d9;
+}
+#solutions > div {
+  padding: 9.375rem 7.5rem;
+  background: var(--paper);
+}
