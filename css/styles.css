@@ -396,3 +396,35 @@ h3 {
 .project:is(:hover, :focus-visible, [aria-expanded="true"]) .caption {
   transform: none;
 }
+
+/* Agency interior */
+#interior {
+  margin-top: 9.375rem;
+}
+.studio-image {
+  width: min(35.625rem, 100%);
+  aspect-ratio: 570/780;
+  background: #d9d9d9;
+}
+.copy {
+  margin-top: 3rem;
+}
+.copy p + p {
+  margin-top: 1.75rem;
+}
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.875rem;
+  margin-top: 9.375rem;
+  padding-top: 9.375rem;
+  border-top: 1px solid #e0e0e0;
+}
+.benefits article {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1.875rem;
+}
+.benefits h3 {
+  margin-bottom: 1rem;
+}
