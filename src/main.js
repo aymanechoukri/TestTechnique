@@ -40,3 +40,18 @@ for (const project of projects) {
     for (const tile of projects) tile.setAttribute("aria-expanded", tile === project && expand);
   });
 }
+
+const reviews = document.querySelector(".reviews");
+const dots = document.querySelector(".dots");
+reviews.setAttribute("aria-live", "polite");
+const cards = Array.from(reviews.children);
+cards.forEach((card, index) => {
+  const dot = document.createElement("button");
+  dot.setAttribute("aria-label", "Show " + card.querySelector("strong").textContent.trim() + " first");
+  dot.setAttribute("aria-pressed", index === 0);
+  dot.addEventListener("click", () => {
+    reviews.replaceChildren(...cards.slice(index), ...cards.slice(0, index));
+    for (const item of dots.children) item.setAttribute("aria-pressed", item === dot);
+  });
+  dots.append(dot);
+});

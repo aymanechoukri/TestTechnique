@@ -493,3 +493,29 @@ h3 {
   color: var(--ink);
   margin-bottom: 0.5rem;
 }
+
+.dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4.625rem auto -0.5rem;
+}
+.dots button {
+  display: grid;
+  place-items: center;
+  width: 1rem;
+  height: 2rem;
+}
+.dots button:before {
+  content: "";
+  background: white;
+  width: 0.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.dots button[aria-pressed="true"] {
+  width: 1.5rem;
+}
+.dots button[aria-pressed="true"]:before {
+  width: 1rem;
+}
