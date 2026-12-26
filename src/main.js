@@ -32,3 +32,11 @@ slides.forEach((slide, index) => {
   });
   slideBar.append(button);
 });
+
+const projects = document.querySelectorAll(".project");
+for (const project of projects) {
+  project.addEventListener("click", () => {
+    const expand = project.getAttribute("aria-expanded") === "false";
+    for (const tile of projects) tile.setAttribute("aria-expanded", tile === project && expand);
+  });
+}
