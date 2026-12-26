@@ -835,3 +835,230 @@ footer li:is(:hover, :focus-within) {
     grid-template-columns: 5% 62% 1fr;
   }
 }
+
+/* Narrow screens */
+@media (max-width: 760px) {
+  :root {
+    font-size: 16px;
+  }
+  body,
+  .lead,
+  .description-hook,
+  #features ul,
+  .ribbon {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .logo {
+    font-size: 30px;
+    line-height: 44px;
+  }
+  .header .quote {
+    width: 110px;
+    line-height: 40px;
+  }
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 120px 6% 0;
+    background-position: center bottom;
+    background-size: 145% auto;
+  }
+  .hook-home {
+    padding: 0;
+  }
+  .eyebrow {
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .title2-hook {
+    font-size: clamp(32px, 10vw, 62px);
+    margin: 18px 0;
+  }
+  .hook-image {
+    width: 78%;
+    align-self: center;
+    max-width: 340px;
+    margin-top: 36px;
+  }
+  .lines {
+    top: auto;
+    bottom: 22%;
+    right: 5%;
+  }
+  .lines button {
+    padding: 11px 0;
+    width: 40px;
+  }
+  .more-info {
+    font-size: 17px;
+    padding: 14px 38px;
+    margin-top: 32px;
+  }
+  h2 {
+    font-size: clamp(31px, 9.1vw, 48px);
+    margin-top: 12px;
+  }
+  h3,
+  .reviews strong,
+  .caption strong {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+  .wrap {
+    width: 88%;
+  }
+  .split,
+  #about,
+  #features,
+  #interior .split,
+  .benefits,
+  .columns,
+  .reviews {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .stack {
+    width: min(90%, 380px);
+    aspect-ratio: 1.1;
+    margin: auto;
+  }
+  .stack:after {
+    outline-width: 5px;
+  }
+  .lead,
+  .copy {
+    margin-top: 24px;
+  }
+  .capabilities,
+  .posts,
+  #services {
+    grid-template-columns: 1fr;
+  }
+  .capabilities,
+  .projects,
+  .reviews,
+  .posts {
+    margin-top: 40px;
+  }
+  .capabilities img,
+  .benefits img {
+    width: 60px;
+    margin-bottom: 14px;
+  }
+  .capabilities h3,
+  .benefits h3 {
+    margin-bottom: 10px;
+  }
+  #services img {
+    aspect-ratio: 1.4;
+    height: auto;
+  }
+  #services article {
+    padding: 44px 7%;
+  }
+  #features > div {
+    padding: 0;
+  }
+  #features ul {
+    gap: 14px;
+    margin-top: 32px;
+  }
+  #features li {
+    background-size: 22px;
+  }
+  #features a,
+  #portfolio .more-info {
+    margin: 36px 0 0;
+  }
+  #features img {
+    max-width: 340px;
+    margin: auto;
+  }
+  #portfolio {
+    padding-inline: 6%;
+    background: linear-gradient(var(--paper) calc(100% - 92px), white 0);
+  }
+  .projects {
+    margin-inline: -6.82%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .caption {
+    padding: 12px;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+  .caption strong {
+    font-size: 16px;
+  }
+  .studio-image {
+    aspect-ratio: 1.2;
+  }
+  #solutions {
+    grid-template-columns: 5% 1fr;
+  }
+  #solutions > div {
+    padding: 60px 7%;
+  }
+  #solutions:after {
+    grid-column: 1/-1;
+    height: 66vw;
+    margin: 0;
+  }
+  .partners {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+  }
+  .partners img {
+    width: 36%;
+  }
+  #testimonials {
+    background-size: 150% auto;
+  }
+  .reviews figure {
+    padding: 44px 24px;
+  }
+  .reviews[aria-live] figure:not(:first-child) {
+    display: none;
+  }
+  .dots {
+    margin: 30px auto 0;
+  }
+  .dots button,
+  .dots button[aria-pressed="true"] {
+    width: 40px;
+    height: 44px;
+  }
+  .byline {
+    margin-top: 24px;
+  }
+  .posts h3 {
+    margin-top: 12px;
+  }
+  .ribbon .wrap {
+    flex-direction: column;
+    gap: 20px;
+    padding-block: 32px;
+  }
+  .ribbon .logo {
+    order: -1;
+  }
+  .copyright {
+    font-size: 14px;
+  }
+  .columns {
+    overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 560px) and (max-width: 760px) {
+  .capabilities,
+  .posts,
+  .columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .columns address > div {
+    display: block;
+  }
+}
