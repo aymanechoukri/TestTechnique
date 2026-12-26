@@ -325,3 +325,28 @@ h3 {
   background: white;
   margin-right: 1.25rem;
 }
+
+/* Features */
+#features {
+  margin-top: 10.5625rem;
+  align-items: start;
+}
+#features > div {
+  padding: 4.0625rem 0 0 7.5rem;
+}
+#features img {
+  width: 100%;
+}
+#features ul {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  font: 400 1.25rem/1.875rem var(--open);
+}
+#features li {
+  padding-left: 3.25rem;
+  background: url(../images/check.svg) left top/1.75rem no-repeat;
+}
+#features a {
+  margin: 5rem 0 0 0.125rem;
+}
