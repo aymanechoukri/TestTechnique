@@ -74,3 +74,28 @@ document.addEventListener("keydown", (event) => {
 header.addEventListener("focusout", (event) => {
   if (!header.contains(event.relatedTarget)) setMenu(false);
 });
+
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.from(".hook-home, .hook-image", {
+      opacity: 0,
+      y: 18,
+      duration: 0.6,
+      stagger: 0.1,
+      clearProps: "opacity,transform",
+    });
+    for (const element of document.querySelectorAll(
+      "main h2, .capabilities article, #services article, .benefits article, .posts article, .partners, .reviews",
+    )) {
+      gsap.from(element, {
+        scrollTrigger: { trigger: element, start: "top 95%", once: true },
+        opacity: 0,
+        y: 20,
+        duration: 0.55,
+        ease: "power2.out",
+        clearProps: "opacity,transform",
+      });
+    }
+  });
+}
