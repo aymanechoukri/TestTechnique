@@ -20,8 +20,7 @@ The hero and Features use gray silhouettes. Both About images, the bag project, 
 ## GitHub and Netlify
 
 1. Review `git status`, `git log --oneline` and `git remote -v`. Confirm that origin points to the intended GitHub repository.
-2. Once publishing is approved, run `git push -u origin main`.
-3. Import that repository in Netlify. Select main, leave the build command empty and publish the repository root (`.`). Use the Git checkout to exclude local references and temporary test files. Review the preview before going live.
+2. Import that repository in Netlify. Select main, leave the build command empty and publish the repository root (`.`). Use the Git checkout to exclude local references and temporary test files. Review the preview before going live.
 
 ## 90-second demo
 
