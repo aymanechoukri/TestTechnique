@@ -350,3 +350,25 @@ h3 {
 #features a {
   margin: 5rem 0 0 0.125rem;
 }
+
+/* Portfolio */
+#portfolio {
+  text-align: center;
+  padding-top: 9.375rem;
+  background: linear-gradient(var(--paper) calc(100% - 9.25rem), white 0);
+}
+.projects {
+  margin-top: 5rem;
+}
+.projects figure {
+  margin: 0;
+  aspect-ratio: 480/430;
+  background: #cecece;
+}
+.projects img {
+  width: 100%;
+}
+#portfolio .more-info {
+  margin-top: 5rem;
+  background: var(--ink);
+}
