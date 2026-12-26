@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: var(--font-dm);
+    color: white;
+}
+
+:root {
+    --font-open: 'Open Sans', sans-serif;
+    --font-hind: 'Hind', sans-serif;
+    --font-dm: 'DM Sans', sans-serif;
+    --font-mulish: 'Mulish', sans-serif;
+    --font-anton: 'Anton', sans-serif;
+    --font-roboto: 'Roboto', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: 10px auto;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    padding: 0;
+    margin: 0;
+}
+
+.logo {
+    font-family: var(--font-anton);
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.link-bar {
+    position: relative;
+    list-style: none;
+    color: white;
+    font-family: var(--font-open);
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.link-bar a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.link-bar:hover {
+    color: #c3c3c3;
+}
+
+.link-bar:not(.quote)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: #3D5AFE;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+.link-bar:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.quote {
+    border: 1px solid #3D5AFE;
+    padding: 12px 24px;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    border: 1px solid white;
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.quote:hover {
+    background: #3D5AFE;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(61, 90, 254, 0.4);
+}
+
+.quote:active {
+    transform: scale(0.96);
+}
+
+
+
+/* Home */
+#home {
+    background-color: #3D5AFE;
+    height: 100vh;
+    width: 100%;
+}
+
