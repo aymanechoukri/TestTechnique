@@ -142,5 +142,53 @@ img {
 }
 #home {
   background: var(--blue);
-  min-height: 100vh;
+  color: white;
+}
+
+/* Hero */
+.home-container {
+  max-width: 120rem;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 50.625rem 48.75rem;
+  padding: 10rem 4.6875rem 0 15.9375rem;
+  align-items: end;
+  position: relative;
+}
+.hook-home {
+  padding-bottom: 15.9375rem;
+}
+.eyebrow,
+.description-hook {
+  font: 600 1.25rem/1.875rem var(--open);
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.title-hook,
+.description-hook {
+  color: var(--pale);
+}
+.title2-hook {
+  font: 600 5.625rem/5.625rem var(--hind);
+  margin-block: 1.75rem;
+}
+.description-hook {
+  font-weight: 400;
+  text-transform: none;
+}
+.more-info {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 1.25rem 5rem;
+  border-radius: 0.5rem;
+  font: 600 1.25rem/1.75rem var(--open);
+  margin-top: 3.75rem;
+}
+.hook-home .more-info {
+  background: white;
+  color: var(--ink);
+}
+.hook-image img {
+  width: 100%;
 }
