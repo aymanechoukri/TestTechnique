@@ -449,3 +449,12 @@ h3 {
   padding: 9.375rem 7.5rem;
   background: var(--paper);
 }
+
+.partners {
+  display: flex;
+  justify-content: space-between;
+  margin-block: 9.375rem;
+}
+.partners img {
+  width: 10rem;
+}
