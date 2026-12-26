@@ -192,3 +192,29 @@ img {
 .hook-image img {
   width: 100%;
 }
+
+.home-container {
+  background: url(../images/hero-pattern.svg) center/100% auto no-repeat;
+}
+.lines {
+  position: absolute;
+  right: 6.25rem;
+  top: 36.125rem;
+  display: grid;
+}
+.lines button {
+  display: flex;
+  justify-content: end;
+  padding: 0.25rem 0;
+  width: 3.125rem;
+}
+.lines button::before {
+  content: "";
+  width: 1.875rem;
+  height: 0.25rem;
+  background: white;
+  transition: width 0.25s;
+}
+.lines button[aria-pressed="true"]::before {
+  width: 100%;
+}

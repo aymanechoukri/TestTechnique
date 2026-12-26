@@ -4,3 +4,31 @@ function updateHeader() {
 }
 updateHeader();
 window.addEventListener("scroll", updateHeader, { passive: true });
+
+// Reuse the available agency and portfolio introductions for the other slides.
+const hero = document.querySelector(".hook-home");
+const slideBar = document.querySelector(".lines");
+const slides = [hero.cloneNode(true)];
+for (const id of ["about", "portfolio"]) {
+  const source = document.getElementById(id);
+  if (!source) continue;
+  const slide = hero.cloneNode(true);
+  for (const [target, selector] of [
+    [".eyebrow", ".eyebrow"],
+    ["h1", "h2"],
+    [".description-hook", ".lead"],
+  ])
+    slide.querySelector(target).innerHTML = source.querySelector(selector).innerHTML;
+  slide.querySelector("a").href = "#" + id;
+  slides.push(slide);
+}
+slides.forEach((slide, index) => {
+  const button = document.createElement("button");
+  button.setAttribute("aria-label", "Show " + slide.querySelector(".eyebrow").textContent.trim());
+  button.setAttribute("aria-pressed", index === 0);
+  button.addEventListener("click", () => {
+    hero.innerHTML = slide.innerHTML;
+    for (const item of slideBar.children) item.setAttribute("aria-pressed", item === button);
+  });
+  slideBar.append(button);
+});
