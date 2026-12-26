@@ -218,3 +218,68 @@ img {
 .lines button[aria-pressed="true"]::before {
   width: 100%;
 }
+
+/* Shared section typography and layout */
+.wrap {
+  width: min(88.125rem, 90%);
+  margin-inline: auto;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.875rem;
+  align-items: center;
+}
+h2,
+h3 {
+  font: 600 4.375rem/5rem var(--hind);
+  color: var(--ink);
+}
+h2 {
+  margin-top: 1.25rem;
+}
+h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.lead {
+  margin-top: 3rem;
+  font: 400 1.25rem/1.875rem var(--open);
+}
+/* About */
+#about {
+  margin-block: 9.375rem;
+}
+.stack {
+  width: 37.5rem;
+  max-width: 100%;
+  aspect-ratio: 600/1018;
+  position: relative;
+}
+.stack:before,
+.stack:after {
+  content: "";
+  position: absolute;
+  width: 80%;
+  height: 74.656%;
+  background: #cecece;
+}
+.stack:after {
+  bottom: 0;
+  right: 0;
+  background: #d9d9d9;
+  outline: 0.5rem solid white;
+}
+.capabilities {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.375rem 1.875rem;
+  margin-top: 4.25rem;
+}
+.capabilities img {
+  width: 5rem;
+  margin-bottom: 1.5rem;
+}
+.capabilities h3 {
+  margin-bottom: 1.25rem;
+}
