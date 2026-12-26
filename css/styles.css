@@ -621,3 +621,47 @@ footer li:is(:hover, :focus-within) {
   border-top: 1px solid #9e9e9e;
   white-space: pre-wrap;
 }
+
+/* Collapsible navigation */
+.menu {
+  display: none;
+}
+@media (max-width: 900px) {
+  .header,
+  .header.scrolled {
+    padding: 12px 5%;
+    background: var(--blue);
+  }
+  .header .quote {
+    margin-left: auto;
+    font-size: 14px;
+  }
+  .menu {
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    order: 3;
+    margin-left: 20px;
+    min-height: 44px;
+  }
+  #navigation {
+    position: absolute;
+    inset: 100% 0 auto;
+    background: var(--blue);
+    padding: 12px 5% 24px;
+    max-height: 75vh;
+    overflow: auto;
+  }
+  .nav-bar {
+    display: grid;
+    gap: 0;
+    font-size: 18px;
+  }
+  .link-bar a {
+    display: block;
+    padding: 12px 0;
+  }
+  .menu[aria-expanded="false"] + nav {
+    display: none;
+  }
+}
