@@ -6,6 +6,9 @@
     <script defer src="src/vendor/gsap.min.js"></script>
     <script defer src="src/vendor/ScrollTrigger.min.js"></script>
     <script defer src="src/main.js"></script>
+    <link rel="preload" href="fonts/hind-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/open-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/open-sans-600.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./css/styles.css" />
     <title>urho. — Creative Studio</title>
   </head>
@@ -44,7 +47,13 @@
             <a class="more-info" href="#about">Read more</a>
           </div>
           <div class="hook-image">
-            <img src="images/image.png" width="780" height="920" alt="Agency team member" />
+            <img
+              src="images/hero.webp"
+              fetchpriority="high"
+              width="780"
+              height="920"
+              alt="Agency team member"
+            />
           </div>
         </div>
       </section>
