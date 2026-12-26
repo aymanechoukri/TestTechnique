@@ -546,3 +546,78 @@ h3 {
 .posts article:nth-child(2) h3 {
   color: var(--blue);
 }
+
+/* Footer */
+footer {
+  color: #9e9e9e;
+  background: var(--ink);
+}
+.ribbon {
+  background: var(--blue);
+  color: white;
+  font-size: 1.25rem;
+}
+.ribbon .wrap,
+.social {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ribbon .wrap {
+  padding-block: 3rem;
+}
+.social {
+  gap: 1.25rem;
+}
+.social img {
+  width: 1.625rem;
+}
+.social img:first-child {
+  width: 1.75rem;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.875rem;
+  padding-block: 9.375rem;
+}
+.columns h3 {
+  color: white;
+  margin-bottom: 1.5rem;
+}
+.columns :is(nav, section:last-child) h3 {
+  line-height: 2.125rem;
+}
+.read {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  color: white;
+}
+address,
+footer ul {
+  display: grid;
+  gap: 1.5rem;
+  font-style: normal;
+}
+address > div {
+  display: grid;
+  grid-template-columns: 1.75rem 1fr;
+  gap: 1.25rem;
+}
+footer li {
+  background: url(../images/arrow.svg) left top/1.25rem 1.75rem no-repeat;
+  padding-left: 2.25rem;
+}
+footer li:is(:hover, :focus-within) {
+  background-image: url(../images/arrows.svg);
+  background-size: 1.75rem;
+  padding-left: 2.75rem;
+  color: white;
+}
+.copyright {
+  padding-block: 3rem;
+  text-align: center;
+  border-top: 1px solid #9e9e9e;
+  white-space: pre-wrap;
+}
